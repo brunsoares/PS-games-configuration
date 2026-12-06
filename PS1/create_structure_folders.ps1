@@ -1,6 +1,6 @@
 # Organizar jogos de PS1 para Adrenaline
 # Caminho dos jogos e onde ficarão as pastas organizadas
-$SourcePath = "G:\bkps_hds\ISOS_VITA\ps"
+$SourcePath = "B:\<diretorio_conversao_dos_arquivos>\jogos_convertidos"
 
 if (-not (Test-Path -LiteralPath $SourcePath -PathType Container)) {
     Write-Host "ERRO: Pasta de origem não encontrada: $SourcePath" -ForegroundColor Red
