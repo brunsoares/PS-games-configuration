@@ -76,7 +76,7 @@ O script percorre os arquivos ISO e realiza a conversão para CSO.
 ## Referências
 
 - [MaxCSO - Github](https://github.com/unknownbrackets/maxcso)
-- [Roms - PSP - NoPayStation](https://www.cfwaifu.com/nopaystation//)
+- [Roms - PSP - NoPayStation](https://www.cfwaifu.com/nopaystation/)
 - [Roms - PSP - RomsFun](https://romsfun.com/roms/playstation-portable/)
 - [Roms](https://github.com/r-Roms/r-Roms.github.io)
 - [Adrenaline - PSVita](https://adrenaline.sarcasticat.com/docs)
