@@ -6,7 +6,7 @@ Este repositório reúne scripts e instruções para organizar jogos e preparar 
 
 | Pasta                | Conteúdo                                                                                                                                       |
 | -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| [PS1](PS1/README.md) | Conversão de jogos BIN/CUE para PBP, para uso pelo Adrenaline no PS Vita.                                                                      |
+| [PS1](PS1/README.md) | Conversão de jogos BIN/CUE para PBP e organização de pastas, para uso pelo Adrenaline no PS Vita.                                              |
 | [PS2](PS2/README.md) | Inventário de ISOs, identificação do Game ID e renomeação para organização e uso no Open PS2 Loader (OPL), além de instruções de configuração. |
 | [PSP](PSP/README.md) | Conversão de arquivos ISO para CSO, reduzindo o espaço ocupado para uso no PSP ou pelo Adrenaline no PS Vita.                                  |
 

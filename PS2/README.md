@@ -290,3 +290,4 @@ Mantenha cópias de segurança periódicas da pasta `VMC`.
 - [FunTuna - GitHub](https://github.com/MechaResearch/MechaPwn)
 - [Python - Downloads](https://www.python.org/downloads/)
 - [Roms - PS2](https://romsfun.com/roms/playstation-2/)
+- [Roms](https://github.com/r-Roms/r-Roms.github.io)

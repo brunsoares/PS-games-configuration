@@ -26,12 +26,14 @@ PS1/
 │   │   └── jogo.PBP
 │   └── ...
 │
-└── converter_to_pbp.ps1
+├── converter_to_pbp.ps1
+└── create_structure_folders.ps1
 ```
 
 - **isos_bruta:** contém os jogos originais em BIN/CUE.
 - **iso_convertida:** recebe os jogos convertidos para PBP.
 - **converter_to_pbp.ps1:** script responsável pela conversão automatizada.
+- **create_structure_folders.ps1:** organiza arquivos PBP para uso no Adrenaline.
 
 ## Requisitos
 
@@ -82,8 +84,21 @@ O script realiza automaticamente:
 
 Ao finalizar, a pasta `iso_convertida` conterá os jogos no formato PBP, organizados individualmente e prontos para transferência ao PS Vita e utilização pelo Adrenaline.
 
+## Organizar arquivos PBP para o Adrenaline
+
+O script `create_structure_folders.ps1` organiza os arquivos `.PBP` que estão diretamente na pasta de origem. Para cada arquivo, cria uma subpasta com o nome do jogo e move o arquivo para ela como `EBOOT.PBP`. Se a subpasta já existir, o jogo é ignorado.
+
+Antes de executar, ajuste `$SourcePath` no início do script para apontar para a pasta que contém os arquivos PBP. Depois, abra o PowerShell na pasta `PS1` e execute:
+
+```powershell
+.\create_structure_folders.ps1
+```
+
+O script move os arquivos originais; ele não cria cópias.
+
 ## Referências
 
 - [PsxPackager - Github](https://github.com/RupertAvery/PSXPackager)
 - [Roms - PS1](https://romsfun.com/roms/playstation/)
+- [Roms](https://github.com/r-Roms/r-Roms.github.io)
 - [Adrenaline - PSVita](https://adrenaline.sarcasticat.com/docs)
