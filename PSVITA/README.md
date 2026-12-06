@@ -47,3 +47,17 @@ Referências: [guia YAMT](https://vita.hacks.guide/yamt) e [guia StorageMgr](htt
 
 As anotações originais também citavam ROMs e NoPayStation. Esses itens dizem respeito a conteúdo de jogos, não são necessários para instalar HENlo, VitaShell, VitaDeploy ou Adrenaline. As demais pastas desse projeto mostram **scripts** para configurar os jogos adequadamente.
 
+## RetroFlow — visualização personalizada dos jogos
+
+O RetroFlow é um launcher com visualização em estilo *cover flow* 3D. Ele reúne jogos em categorias, coleções e listas de favoritos/recém-jogados, e pode exibir capas. Ele organiza e inicia os jogos, mas não substitui os emuladores necessários para executá-los. A versão anotada para instalação é a **8.5.0**.
+
+### Instalação
+
+1. No PC, baixe o arquivo VPK na [release 8.5.0 do RetroFlow](https://github.com/jimbob4000/RetroFlow-Launcher/releases/tag/v8.5.0).
+2. Transfira o VPK para o Vita por USB ou FTP usando o VitaShell.
+3. No VitaShell, localize e instale o VPK.
+4. Abra o RetroFlow. Na primeira execução, ele pode instalar arquivos auxiliares do Adrenaline e o Adrenaline Bubble Booter; reinicie o console se solicitado.
+5. Mantenha instalado o **RetroFlow Adrenaline Launcher** criado pelo instalador: ele é usado para iniciar jogos PSP/PS1 pelo Adrenaline.
+6. Coloque os backups legais nas pastas reconhecidas pelo RetroFlow ou configure os diretórios pelo navegador de arquivos do próprio launcher. Depois, use **Rescan** para atualizar a biblioteca e, se desejar, baixe as capas.
+
+O Adrenaline é necessário para jogos PSP/PS1. Outros sistemas podem exigir emuladores próprios, que devem ser instalados separadamente. Consulte o [guia completo de instalação e configuração](https://github.com/jimbob4000/RetroFlow-Launcher#installation--setup) para pastas, emuladores compatíveis e solução de problemas.
